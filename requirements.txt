@@ -1,0 +1,13 @@
+# Tiny LLM Playground - Python dependencies
+# Install with:  pip install -r requirements.txt
+# Everything here is free and runs locally - no API keys needed.
+
+streamlit>=1.50          # the web user interface
+tiktoken>=0.7            # OpenAI's open-source tokenizers (cl100k_base, o200k_base)
+torch>=2.5               # deep-learning engine that runs the models (CPU is fine)
+transformers>=4.44       # loads the pretrained GPT-2 / DistilGPT2 models
+sentence-transformers>=3.0  # loads the pretrained sentence-embedding model
+numpy>=1.26
+pandas>=2.1
+plotly>=5.20             # interactive charts
+pytest>=8.0              # (optional) for running the tests
